@@ -108,6 +108,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				icon: "material-symbols:celebration",
 			},
 			{
+				name: "Our 300 days",
+				url: "https://300days.853697.xyz/",
+				external: true,
+				icon: "material-symbols:cake",
+			},
+			{
 				name: "记账",
 				url: "https://ledger.853697.xyz/",
 				external: true,
