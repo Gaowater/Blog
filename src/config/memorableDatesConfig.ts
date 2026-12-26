@@ -39,5 +39,6 @@ export const memorableDates: MemorableDate[] = [
   { date: "2026-09-29", label: "第一次和你一起去旅行（青岛）" },
   { date: "2026-10-04", label: "第一次体会到和你旅行结束的不舍" },
   { date: "2026-12-03", label: "300天纪念日" },
+  { date: "2026-12-23", label: "Black Wednesday!" },
   // { date: "2026-XX-XX", label: "纪念日" },
 ];
